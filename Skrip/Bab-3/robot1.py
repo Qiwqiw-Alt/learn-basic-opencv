@@ -1,0 +1,23 @@
+# Robot versi 1
+
+print('Robot pertama:')
+print('--------------')
+print('|  xx    xx  |')
+print('|            |')
+print('|            |')
+print('|     --     |')
+print('--------------')
+print('  ||      ||  ')
+print('  ||      ||  ')
+print('  --      --  ')
+print();
+print('Robot kedua:')
+print('--------------')
+print('|  xx    xx  |')
+print('|            |')
+print('|            |')
+print('|     --     |')
+print('--------------')
+print('  ||      ||  ')
+print('  ||      ||  ')
+print('  --      --  ')
